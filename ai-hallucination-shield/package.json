@@ -1,0 +1,27 @@
+{
+  "name": "ai-hallucination-shield",
+  "version": "1.0.0",
+  "description": "Systematic approach to prevent AI hallucination in single-agent and multi-agent systems",
+  "main": "SKILL.md",
+  "keywords": [
+    "ai",
+    "hallucination",
+    "multi-agent",
+    "prompt-engineering",
+    "reliability",
+    "dearfamily-ai",
+    "u-theory",
+    "ai-agents",
+    "lobster-ai"
+  ],
+  "author": "普智小博博 (Puzhi Xiaobobo) & DearFamily AI Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/puzhi-xiaobobo/ai-hallucination-shield.git"
+  },
+  "bugs": {
+    "url": "https://github.com/puzhi-xiaobobo/ai-hallucination-shield/issues"
+  },
+  "homepage": "https://github.com/puzhi-xiaobobo/ai-hallucination-shield#readme"
+}
